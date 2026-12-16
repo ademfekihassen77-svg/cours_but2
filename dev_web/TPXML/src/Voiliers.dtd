@@ -1,0 +1,29 @@
+        <!ELEMENT voiliers (voilier+)>
+        <!ATTLIST voiliers transat CDATA #REQUIRED>
+
+        <!ELEMENT voilier (nom, architecte, photo, skipeur, auteur_saisie)>
+
+        <!ATTLIST voilier
+                numero   CDATA #REQUIRED
+                class    CDATA #REQUIRED
+                longueur CDATA #REQUIRED
+                annee    CDATA #REQUIRED
+                >
+
+        <!ELEMENT architecte (#PCDATA)>
+        <!ELEMENT photo (#PCDATA)>
+        <!ELEMENT auteur_saisie (#PCDATA)>
+
+        <!ELEMENT skipeur (nom, port_attache, nationalite)>
+
+        <!ATTLIST skipeur
+                age           CDATA #REQUIRED
+                sex           CDATA #REQUIRED
+                participation CDATA #REQUIRED
+                >
+
+        <!ELEMENT port_attache (#PCDATA)>
+        <!ELEMENT nationalite (#PCDATA)>
+
+
+        <!ELEMENT nom (#PCDATA)>

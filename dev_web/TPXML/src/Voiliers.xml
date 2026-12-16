@@ -1,0 +1,1268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<voiliers transat="Route du Rhum 2026">
+  <voilier numero="1" class="Ultim" longueur="32" annee="2026">
+    <nom>Maxi Edmond de Rothschild</nom>
+    <architecte>Gitana / Team Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_01cdd20130264d14a59b47df52ad02ff~mv2.webp/v1/fill/w_280,h_175,al_c,q_85,enc_auto/df962b_01cdd20130264d14a59b47df52ad02ff~mv2.webp</photos>
+    <skipeur age="52" sex="H" participation="1">
+      <nom>Charles CAUDRELIER</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Isabelle R</auteur_saisie>
+  </voilier>
+  <voilier numero="2" class="Class40" longueur="12,2" annee="2022">
+    <nom>#EMPOWHER</nom>
+    <architecte>Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_ecf07ceff0d942cfa9dc868745b954ad~mv2.webp/v1/fill/w_280,h_175,al_c,q_85,enc_auto/df962b_ecf07ceff0d942cfa9dc868745b954ad~mv2.webp</photos>
+    <skipeur age="38" sex="F" participation="0">
+      <nom>Pamela LEE</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>Irlande</nationalite>
+    </skipeur>
+    <auteur_saisie>Isabelle R</auteur_saisie>
+  </voilier>
+  <voilier numero="3" class="Class40" longueur="12,2" annee="2020">
+    <nom>ALICE MILLIAT FOUNDATION</nom>
+    <architecte>Sam Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_b4153f4897e1400daf32807d65e21a91~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_b4153f4897e1400daf32807d65e21a91~mv2.webp</photos>
+    <skipeur age="31" sex="H" participation="0">
+      <nom>Aina BAUZA ROIG</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>Espagne</nationalite>
+    </skipeur>
+    <auteur_saisie>Isabelle R</auteur_saisie>
+  </voilier>
+  <voilier numero="4" class="Class40" longueur="12,2" annee="2008">
+    <nom>YODA - GROUPE PRENVEILLE</nom>
+    <architecte>M lombard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_5a5e4ee920cf4448a894913de44bac19~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_5a5e4ee920cf4448a894913de44bac19~mv2.webp</photos>
+    <skipeur age="37" sex="H" participation="0">
+      <nom>Yohan BERTRAND</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Souleymane</auteur_saisie>
+  </voilier>
+  <voilier numero="5" class="Class40" longueur="12,19" annee="2023">
+    <nom>WASABII</nom>
+    <architecte>Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_c7b3f8c3f2d64a71b99e2f37cdb9bd71~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_c7b3f8c3f2d64a71b99e2f37cdb9bd71~mv2.webp</photos>
+    <skipeur age="57" sex="H" participation="0">
+      <nom>Stéphane BODIN</nom>
+      <port_attache>La Rochelle</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Souleymane</auteur_saisie>
+  </voilier>
+  <voilier numero="6" class="Class40" longueur="12,2" annee="2023">
+    <nom>PLASTIC ODYSSEY</nom>
+    <architecte>Sam Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_15344bc487f2473eb8d08402fc749bf3~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_15344bc487f2473eb8d08402fc749bf3~mv2.jpg</photos>
+    <skipeur age="30" sex="H" participation="1">
+      <nom>Jules BONNIER</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Souleymane</auteur_saisie>
+  </voilier>
+  <voilier numero="7" class="Class40" longueur="12,2" annee="2014">
+    <nom>INHERENT -PHARE40</nom>
+    <architecte>Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_f0791fe6ffb1478fb0c6444508aeadd2~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_f0791fe6ffb1478fb0c6444508aeadd2~mv2.webp</photos>
+    <skipeur age="37" sex="H" participation="1">
+      <nom>Mathieu CLAVEAU</nom>
+      <port_attache>Marseille</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Souleymane</auteur_saisie>
+  </voilier>
+  <voilier numero="8" class="Class40" longueur="12,2" annee="2022">
+    <nom>VSF SPORTS</nom>
+    <architecte>Gianluca guelfi</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_54a52db53f68432b9e55e77c79fda9a1~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_54a52db53f68432b9e55e77c79fda9a1~mv2.jpg</photos>
+    <skipeur age="27" sex="H" participation="0">
+      <nom>Pep COSTA</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>Espagne</nationalite>
+    </skipeur>
+    <auteur_saisie>Souleymane</auteur_saisie>
+  </voilier>
+  <voilier numero="9" class="Vintage Mono" longueur="25,7" annee="2001">
+    <nom>GRAIN DE SABLE</nom>
+    <architecte>GILLES VATON</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_3210eacca6d34ab190751d89a27359f4~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_3210eacca6d34ab190751d89a27359f4~mv2.webp</photos>
+    <skipeur age="57" sex="H" participation="0">
+      <nom>Christophe BACHMANN</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Lou-Anh</auteur_saisie>
+  </voilier>
+  <voilier numero="10" class="Vintage Mono" longueur="15,2" annee="2003">
+    <nom>EURVAD</nom>
+    <architecte>22,8</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_50916646c6944089898d4d11050f107c~mv2.jpg/v1/fill/w_800,h_450,al_c,q_80,enc_avif,quality_auto/img.jpg</photos>
+    <skipeur age="46" sex="H" participation="0">
+      <nom>Tanguy CARADEC</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Lou-Anh</auteur_saisie>
+  </voilier>
+  <voilier numero="11" class="Vintage Mono" longueur="22,8" annee="1980">
+    <nom>ECHO MER</nom>
+    <architecte>ANDRE MAURIC</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_8683b59ec48e40fcb8de2df94f04dbd9~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_8683b59ec48e40fcb8de2df94f04dbd9~mv2.webp</photos>
+    <skipeur age="55" sex="H" participation="0">
+      <nom>Wilfrid CLERTON</nom>
+      <port_attache>La Rochelle</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Lou-Anh</auteur_saisie>
+  </voilier>
+  <voilier numero="12" class="Vintage Mono" longueur="12,2" annee="2011">
+    <nom>SNSM GUILVINEC</nom>
+    <architecte>Finot</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_e75bb75c89db4e5188e496b8c054edcd~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_e75bb75c89db4e5188e496b8c054edcd~mv2.webp</photos>
+    <skipeur age="66" sex="H" participation="2">
+      <nom>Gilles COLUBI</nom>
+      <port_attache>GUILVINEC</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Lou-Anh</auteur_saisie>
+  </voilier>
+  <voilier numero="13" class="Vintage Mono" longueur="15,24" annee="1990">
+    <nom>TAGAROA</nom>
+    <architecte>Auzepy-Brenneur</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_ce4270929c114d70b3d4d230f03165d6~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_ce4270929c114d70b3d4d230f03165d6~mv2.webp</photos>
+    <skipeur age="67" sex="H" participation="0">
+      <nom>Amaury DE JAMBLINNE DE MEUX</nom>
+      <port_attache>Le Havre / Bruxelles</port_attache>
+      <nationalite>Belgique</nationalite>
+    </skipeur>
+    <auteur_saisie>Lou-Anh</auteur_saisie>
+  </voilier>
+  <voilier numero="14" class="Vintage Mono" longueur="18,3" annee="1991">
+    <nom>LE CIGARE ROUGE</nom>
+    <architecte>Philippe Harlé</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_543f574873574fe9b163edc09d3a6fe3~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_543f574873574fe9b163edc09d3a6fe3~mv2.webp</photos>
+    <skipeur age="57" sex="H" participation="3">
+      <nom>Sidney GAVIGNET</nom>
+      <port_attache>Larmor-Kernevel</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Lou-Anh</auteur_saisie>
+  </voilier>
+  <voilier numero="15" class="Vintage Mono" longueur="20" annee="2006">
+    <nom>FAIAOAHE</nom>
+    <architecte>Ribadeau Dumas</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_e57e8f7f5aa54c8c950e3e2fa07ef691~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_e57e8f7f5aa54c8c950e3e2fa07ef691~mv2.webp</photos>
+    <skipeur age="64" sex="H" participation="1">
+      <nom>Rémy GÉRIN</nom>
+      <port_attache>La Trinité sur Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Lou-Anh</auteur_saisie>
+  </voilier>
+  <voilier numero="16" class="Vintage Multi" longueur="23" annee="2003">
+    <nom>USE IT AGAIN</nom>
+    <architecte>Irens - Cabaret</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_bb65d08549d640e8bfd1d6c828734870~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_bb65d08549d640e8bfd1d6c828734870~mv2.webp</photos>
+    <skipeur age="51" sex="H" participation="2">
+      <nom>Romain PILLIARD</nom>
+      <port_attache>La Trinité sur Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Clément</auteur_saisie>
+  </voilier>
+  <voilier numero="17" class="Vintage Multi" longueur="18,28" annee="1990">
+    <nom>ARKEA - HANDICAP INTERNATIONAL</nom>
+    <architecte>Nigel Irens</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_1b8d2527661f4128b1a5c90c6741ffaf~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_1b8d2527661f4128b1a5c90c6741ffaf~mv2.webp</photos>
+    <skipeur age="47" sex="H" participation="4">
+      <nom>Damien SEGUIN</nom>
+      <port_attache>La Trinité sur Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Clément</auteur_saisie>
+  </voilier>
+  <voilier numero="18" class="Vintage Multi" longueur="11,9" annee="2005">
+    <nom>PERROS-GUIREC</nom>
+    <architecte>Dick Newick</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_b16405a38cb74170889a8a4ce62e2f4e~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_b16405a38cb74170889a8a4ce62e2f4e~mv2.webp</photos>
+    <skipeur age="66" sex="H" participation="0">
+      <nom>Thierry ROGER</nom>
+      <port_attache>Perros-Guirec</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Clément</auteur_saisie>
+  </voilier>
+  <voilier numero="19" class="Vintage Multi" longueur="18,3" annee="2002">
+    <nom>FRENCH TOUCH - OCEANIA HOTELS</nom>
+    <architecte>Marc Lombard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_aa96f5f6f0a642a49c2c1ecce1aa5bce~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_aa96f5f6f0a642a49c2c1ecce1aa5bce~mv2.jpg</photos>
+    <skipeur age="45" sex="H" participation="1">
+      <nom>Eric PÉRON</nom>
+      <port_attache>Brest</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Clément</auteur_saisie>
+  </voilier>
+  <voilier numero="20" class="Vintage Multi" longueur="18,3" annee="1988">
+    <nom>GROUPE GCA</nom>
+    <architecte>Gilles Ollier</architecte>
+    <photos>https://imgs.search.brave.com/Idx9743RFzKhhY86TiT5Ie1UqyfpyunQ0L23DuUuYcU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA3LzY0LzEyLzI1/LzM2MF9GXzc2NDEy/MjU1M19WcjBQWmIw/M3BCbkliWFBaYW1o/Wjh5djZ5M3dVWjB2/dC5qcGc</photos>
+    <skipeur age="56" sex="H" participation="5">
+      <nom>Gilles LAMIRÉ</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Clément</auteur_saisie>
+  </voilier>
+  <voilier numero="21" class="Vintage Multi" longueur="18,3" annee="1994">
+    <nom>Oceans</nom>
+    <architecte>Nigel Irens</architecte>
+    <photos>https://static.wixstatic.com/media/547c0f_48d4340722094609bf24f32646967fea~mv2.avif/v1/fit/w_960,h_2880,q_85,enc_auto/547c0f_48d4340722094609bf24f32646967fea~mv2.avif</photos>
+    <skipeur age="69" sex="H" participation="8">
+      <nom>Francis JOYON</nom>
+      <port_attache>Locmariaquer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Clément</auteur_saisie>
+  </voilier>
+  <voilier numero="22" class="Vintage Multi" longueur="15,8" annee="2022">
+    <nom>MG5 - Wellness Training</nom>
+    <architecte>Barreau Neuman</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_1398a4014676433da4c3730fc3503d6b~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_1398a4014676433da4c3730fc3503d6b~mv2.jpg</photos>
+    <skipeur age="67" sex="H" participation="6">
+      <nom>Marc GUILLEMOT</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Clément</auteur_saisie>
+  </voilier>
+  <voilier numero="23" class="Imoca" longueur="18,3" annee="2006">
+    <nom>FOUSSIER</nom>
+    <architecte>Farr Yacht Design</architecte>
+    <photos>https://static.wixstatic.com/media/917afd_1462a429d0d34f64bb794e9ad05fd8c9~mv2.avif/v1/fit/w_960,h_2880,q_85,enc_auto/917afd_1462a429d0d34f64bb794e9ad05fd8c9~mv2.avif</photos>
+    <skipeur age="41" sex="H" participation="2">
+      <nom>Sébastien MARSSET</nom>
+      <port_attache>Lorient - Kernevel</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Adam</auteur_saisie>
+  </voilier>
+  <voilier numero="24" class="Imoca" longueur="18,3" annee="2007">
+    <nom>Demain c’est loin</nom>
+    <architecte>Bruce Farr</architecte>
+    <photos>https://static.wixstatic.com/media/3e0895_2374fe4b21a240acbfc4275c33dc6c71~mv2.avif/v1/fit/w_960,h_2880,q_85,enc_auto/3e0895_2374fe4b21a240acbfc4275c33dc6c71~mv2.avif</photos>
+    <skipeur age="47" sex="H" participation="1">
+      <nom>Nicolas ROUGER</nom>
+      <port_attache>Marseille</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Adam</auteur_saisie>
+  </voilier>
+  <voilier numero="25" class="Imoca" longueur="18,3" annee="2026">
+    <nom>GROUPE DUBREUIL - AIR CARAÏBES</nom>
+    <architecte>Guillaume Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_d588a24171a8433781f652e7bd74ac3a~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_d588a24171a8433781f652e7bd74ac3a~mv2.jpg</photos>
+    <skipeur age="36" sex="H" participation="0">
+      <nom>Sébastien SIMON</nom>
+      <port_attache>Les Sables d'Olonne</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Adam</auteur_saisie>
+  </voilier>
+  <voilier numero="26" class="Imoca" longueur="18,3" annee="2022">
+    <nom>Vaincre la Mucoviscidose</nom>
+    <architecte>Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_a1563d3f5c3e4514bddb12d8c5610496~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_a1563d3f5c3e4514bddb12d8c5610496~mv2.webp</photos>
+    <skipeur age="40" sex="H" participation="3">
+      <nom>Maxime SOREL</nom>
+      <port_attache>Concarneau</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Adam</auteur_saisie>
+  </voilier>
+  <voilier numero="27" class="Imoca" longueur="18,3" annee="2006">
+    <nom>MILAI - FURUNO</nom>
+    <architecte>Farr Yacht Design</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_218ebe15821e470687e67e28ce2e6f9d~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_218ebe15821e470687e67e28ce2e6f9d~mv2.webp</photos>
+    <skipeur age="41" sex="H" participation="0">
+      <nom>Masa SUZUKI</nom>
+      <port_attache>Cherbourg</port_attache>
+      <nationalite>Japon</nationalite>
+    </skipeur>
+    <auteur_saisie>Adam</auteur_saisie>
+  </voilier>
+  <voilier numero="28" class="Imoca" longueur="18,3" annee="2025">
+    <nom>Les P'tits Doudous</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_5562d6bd16484a439457b011d8008ab1~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_5562d6bd16484a439457b011d8008ab1~mv2.webp</photos>
+    <skipeur age="51" sex="H" participation="3">
+      <nom>Armel TRIPON</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Adam</auteur_saisie>
+  </voilier>
+  <voilier numero="29" class="Vintage Multi" longueur="15" annee="1984">
+    <nom>DES ENFANTS ET DES ARBRES</nom>
+    <architecte>Newick</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_9fe5096272ec46ef887bbcdc1a874216~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_9fe5096272ec46ef887bbcdc1a874216~mv2.jpg</photos>
+    <skipeur age="63" sex="H" participation="2">
+      <nom>Christophe BOGRAND</nom>
+      <port_attache>Morlaix</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Adam</auteur_saisie>
+  </voilier>
+  <voilier numero="30" class="Vintage Multi" longueur="11,3" annee="1980">
+    <nom>ACAPELLA - PROLUDIC - LA CHAINE DE L'ESPOIR</nom>
+    <architecte>Walter Greene</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_63a458f96e4e4058aca8099986c4a1d4~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_63a458f96e4e4058aca8099986c4a1d4~mv2.webp</photos>
+    <skipeur age="71" sex="H" participation="7">
+      <nom>Charlie CAPELLE</nom>
+      <port_attache>La Trinité sur Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Adam</auteur_saisie>
+  </voilier>
+  <voilier numero="31" class="Vintage Multi" longueur="15,25" annee="2023">
+    <nom>TRILOGIK</nom>
+    <architecte>Eric Bruneel</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_2fa1ab978c7146038412d97472f555d2~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_2fa1ab978c7146038412d97472f555d2~mv2.webp</photos>
+    <skipeur age="54" sex="H" participation="3">
+      <nom>DUCOSSON</nom>
+      <port_attache>Pointe-à-pitre</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Souleymane</auteur_saisie>
+  </voilier>
+  <voilier numero="32" class="Vintage Multi" longueur="12,8" annee="1982">
+    <nom>FIFTY FIFTY</nom>
+    <architecte>Dick Newick</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_cd0ad5ce5ab845f18bbd8952467b7568~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_cd0ad5ce5ab845f18bbd8952467b7568~mv2.webp</photos>
+    <skipeur age="64" sex="H" participation="2">
+      <nom>ETHEIMER</nom>
+      <port_attache>La Trinité sur Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Souleymane</auteur_saisie>
+  </voilier>
+  <voilier numero="33" class="Vintage Multi" longueur="15,2" annee="1987">
+    <nom>GRAINE DE COURAGE</nom>
+    <architecte>Irens</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_335b84dfa5284ed0bdcb29caf88f6f98~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_335b84dfa5284ed0bdcb29caf88f6f98~mv2.webp</photos>
+    <skipeur age="34" sex="H" participation="2">
+      <nom>GUEGUEN</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Souleymane</auteur_saisie>
+  </voilier>
+  <voilier numero="34" class="Vintage Multi" longueur="18,28" annee="2022">
+    <nom>WE EXPLORE</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_20afebae24af4309b3bcb1e887f82cf9~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_20afebae24af4309b3bcb1e887f82cf9~mv2.jpg</photos>
+    <skipeur age="53" sex="H" participation="2">
+      <nom>GUIFFANT</nom>
+      <port_attache>Concarneau</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Souleymane</auteur_saisie>
+  </voilier>
+  <voilier numero="35" class="Ocean Fifty" longueur="15,2" annee="2009">
+    <nom>LE RIRE MÉDECIN LAMOTTE</nom>
+    <architecte>Guillaume Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_4a1e17d6e86a4310bb3f95690b3a7566~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_4a1e17d6e86a4310bb3f95690b3a7566~mv2.jpg</photos>
+    <skipeur age="39" sex="H" participation="2">
+      <nom>Luke BERRY</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Paul</auteur_saisie>
+  </voilier>
+  <voilier numero="36" class="Ocean Fifty" longueur="15,24" annee="2025">
+    <nom>EDENRED</nom>
+    <architecte>Romaric Neyhousser</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_595d010a5a0b41cf851695d47a64d7bf~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_595d010a5a0b41cf851695d47a64d7bf~mv2.webp</photos>
+    <skipeur age="24" sex="H" participation="0">
+      <nom>Basile BOURGNON</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Paul</auteur_saisie>
+  </voilier>
+  <voilier numero="37" class="Ocean Fifty" longueur="15,2" annee="2009">
+    <nom>LA FRENCH FAB</nom>
+    <architecte>Irens-Cabaret</architecte>
+    <photos>https://static.wixstatic.com/media/917afd_6ac726c192b1470581675bf25b533b22~mv2.avif/v1/fit/w_960,h_2880,q_85,enc_auto/917afd_6ac726c192b1470581675bf25b533b22~mv2.avif</photos>
+    <skipeur age="45" sex="H" participation="0">
+      <nom>Laurent BOURGUES</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Paul</auteur_saisie>
+  </voilier>
+  <voilier numero="38" class="Imoca" longueur="18,3" annee="2022">
+    <nom>11th Hour Racing</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_9b73a866c3d24b718bd3e63653abe17e~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_9b73a866c3d24b718bd3e63653abe17e~mv2.webp</photos>
+    <skipeur age="38" sex="F" participation="0">
+      <nom>Francesca CLAPCICH</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>Italie/États-Unis</nationalite>
+    </skipeur>
+    <auteur_saisie>Paul</auteur_saisie>
+  </voilier>
+  <voilier numero="39" class="Imoca" longueur="18,3" annee="2010">
+    <nom>Coup de Pouce</nom>
+    <architecte>VPLP Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_69b3f24c1d2942dd834481c1ec31f95e~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_69b3f24c1d2942dd834481c1ec31f95e~mv2.webp</photos>
+    <skipeur age="58" sex="H" participation="3">
+      <nom>Manuel COUSIN</nom>
+      <port_attache>Les Sables d'Olonne</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Paul</auteur_saisie>
+  </voilier>
+  <voilier numero="40" class="Imoca" longueur="18,3" annee="2011">
+    <nom>CAFÉ JOYEUX</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_c6651de0882143389eb2777c1d97b4e2~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_c6651de0882143389eb2777c1d97b4e2~mv2.jpg</photos>
+    <skipeur age="35" sex="H" participation="1">
+      <nom>Nicolas D’ESTAIS</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Paul</auteur_saisie>
+  </voilier>
+  <voilier numero="41" class="Ocean Fifty" longueur="15,24" annee="2017">
+    <nom>VIABILIS OCEANS</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_471b0d3d0d114bc5ab73278aacde332b~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_471b0d3d0d114bc5ab73278aacde332b~mv2.webp</photos>
+    <skipeur age="29" sex="H" participation="2">
+      <nom>Baptiste HULIN</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Achraf</auteur_saisie>
+  </voilier>
+  <voilier numero="42" class="Ocean Fifty" longueur="15,24" annee="2013">
+    <nom>UPWIND BY MERCONCEPT</nom>
+    <architecte>Romaric Neyhousser</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_e78ab08d05d4450caa1cdf23aed90d39~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_e78ab08d05d4450caa1cdf23aed90d39~mv2.webp</photos>
+    <skipeur age="44" sex="F" participation="0">
+      <nom>Anne-Claire LE BERRE</nom>
+      <port_attache>Concarneau</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Achraf</auteur_saisie>
+  </voilier>
+  <voilier numero="43" class="Ocean Fifty" longueur="15,2" annee="2023">
+    <nom>LAZARE X HELIO</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_fde5e3e150c14011a254307085bab55e~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_fde5e3e150c14011a254307085bab55e~mv2.webp</photos>
+    <skipeur age="29" sex="H" participation="0">
+      <nom>Erwan LE DRAOULEC</nom>
+      <port_attache>Locmiquélic</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Achraf</auteur_saisie>
+  </voilier>
+  <voilier numero="44" class="Ocean Fifty" longueur="15,2" annee="2009">
+    <nom>SODEBO FIFTY</nom>
+    <architecte>VPLP Design</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_bcc5f31816554c8182b16fb0746f85a2~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_bcc5f31816554c8182b16fb0746f85a2~mv2.webp</photos>
+    <skipeur age="32" sex="H" participation="0">
+      <nom>Léonard LEGRAND</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Achraf</auteur_saisie>
+  </voilier>
+  <voilier numero="45" class="Ocean Fifty" longueur="15,2" annee="2023">
+    <nom>ELVEST</nom>
+    <architecte>Romaric Neyhousser</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_6591c0d4a56743a2a1926aa09042fca6~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_6591c0d4a56743a2a1926aa09042fca6~mv2.jpg</photos>
+    <skipeur age="36" sex="H" participation="1">
+      <nom>Matthieu PERRAUT</nom>
+      <port_attache>Pornichet</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Achraf</auteur_saisie>
+  </voilier>
+  <voilier numero="46" class="Ocean Fifty" longueur="15,2" annee="2018">
+    <nom>WEWISE</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_16c72703e67e4242a537303dcaa8ae79~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_16c72703e67e4242a537303dcaa8ae79~mv2.jpg</photos>
+    <skipeur age="34" sex="H" participation="0">
+      <nom>Pierre OUIROGA</nom>
+      <port_attache>Pornichet</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Achraf</auteur_saisie>
+  </voilier>
+  <voilier numero="47" class="Ocean Fifty" longueur="15,2" annee="2020">
+    <nom>SOLIDAIRES EN PELOTON BY DELANCHY</nom>
+    <architecte>Romaric Neyhousser</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_71a747d2e9d94912acf048f9bd332252~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_71a747d2e9d94912acf048f9bd332252~mv2.webp</photos>
+    <skipeur age="47" sex="H" participation="3">
+      <nom>Thibaut VAUCHEL-CAMUS</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Achraf</auteur_saisie>
+  </voilier>
+  <voilier numero="48" class="Imoca" longueur="18,28" annee="2007">
+    <nom>FDJ United - Océan Calling</nom>
+    <architecte>Owen Clarke</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_f2c996869859430cb684ecadfdbea20e~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_f2c996869859430cb684ecadfdbea20e~mv2.jpg</photos>
+    <skipeur age="48" sex="H" participation="4">
+      <nom>Fabrice AMEDO</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Rose</auteur_saisie>
+  </voilier>
+  <voilier numero="49" class="Imoca" longueur="18,3" annee="2007">
+    <nom>Resilient</nom>
+    <architecte>Finot - Conq</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_67e37ad66e304fd49db1c21dcd85ca69~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_67e37ad66e304fd49db1c21dcd85ca69~mv2.webp</photos>
+    <skipeur age="30" sex="H" participation="2">
+      <nom>Pierre-Louis ATTWELL</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Rose</auteur_saisie>
+  </voilier>
+  <voilier numero="50" class="Imoca" longueur="18,3" annee="2020">
+    <nom>Bureau Vallée</nom>
+    <architecte>Samuel Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_13b034542e494bf1a8075f98b2e25ae9~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_13b034542e494bf1a8075f98b2e25ae9~mv2.jpg</photos>
+    <skipeur age="41" sex="H" participation="1">
+      <nom>Davy BEAUDART</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Rose</auteur_saisie>
+  </voilier>
+  <voilier numero="51" class="Imoca" longueur="18,3" annee="2023">
+    <nom>Allagrande Mapei</nom>
+    <architecte>Antoine Koch &amp; Finot-Conq</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_fa9c29858de8487695e15acfcb7e4493~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/f962b_fa9c29858de8487695e15acfcb7e4493~mv2.webp</photos>
+    <skipeur age="34" sex="H" participation="1">
+      <nom>Ambrogio BECCARIA</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>Italie</nationalite>
+    </skipeur>
+    <auteur_saisie>Rose</auteur_saisie>
+  </voilier>
+  <voilier numero="52" class="Imoca" longueur="18,3" annee="2022">
+    <nom>Charal</nom>
+    <architecte>Samuel Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_20077b5c137b4c0499e4319fce0d649c~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_20077b5c137b4c0499e4319fce0d649c~mv2.webp</photos>
+    <skipeur age="50" sex="H" participation="3">
+      <nom>Jérémie BEYOU</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Rose</auteur_saisie>
+  </voilier>
+  <voilier numero="53" class="Imoca" longueur="18,3" annee="2015">
+    <nom>April Marine</nom>
+    <architecte>VPLP Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_f6956409921449afa3daf42b1621d053~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_f6956409921449afa3daf42b1621d053~mv2.jpg</photos>
+    <skipeur age="54" sex="H" participation="4">
+      <nom>Arnaud BOISSIÈRES</nom>
+      <port_attache>Les Sables d'Olonne</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Rose</auteur_saisie>
+  </voilier>
+  <voilier numero="54" class="Imoca" longueur="18,3" annee="2024">
+    <nom>Association Petits Princes - Queguiner</nom>
+    <architecte>Guillaume Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_6b7c0ee3b77f4a7e9d67fc54cb45f531~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_6b7c0ee3b77f4a7e9d67fc54cb45f531~mv2.jpg</photos>
+    <skipeur age="31" sex="F" participation="0">
+      <nom>Élodie BONAFOUS</nom>
+      <port_attache>Port La Forêt</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Rose</auteur_saisie>
+  </voilier>
+  <voilier numero="55" class="Class40" longueur="12,2" annee="2022">
+    <nom>OCEANCONNECT</nom>
+    <architecte>Étienne BERTRAND</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_23362a79a4a04dd39ed2dfc460eb505c~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_23362a79a4a04dd39ed2dfc460eb505c~mv2.jpg</photos>
+    <skipeur age="59" sex="H" participation="2">
+      <nom>Yves COURBON</nom>
+      <port_attache>Le Havre</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="56" class="Class40" longueur="12,2" annee="2023">
+    <nom>LEGALLAIS</nom>
+    <architecte>Marc Lombard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_8949aa7317ef4930be8f79b31358bc32~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_8949aa7317ef4930be8f79b31358bc32~mv2.webp</photos>
+    <skipeur age="42" sex="H" participation="0">
+      <nom>Fabien DELAHAYE</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="57" class="Class40" longueur="12,2" annee="2025">
+    <nom>SNSM, Faites un don !</nom>
+    <architecte>Marc Lombard Yacht Design</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_67c0657eee224e6fa19c2653e86b1a2f~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_67c0657eee224e6fa19c2653e86b1a2f~mv2.webp</photos>
+    <skipeur age="52" sex="H" participation="1">
+      <nom>Corentin DOUGUET</nom>
+      <port_attache>Port La Forêt</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="58" class="Class40" longueur="12,2" annee="2022">
+    <nom>DÉFI SOLIDAIRE AVEC ELLYE ET L'ARCHE</nom>
+    <architecte>David Raison</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_045e9966ca0d4a95b58eef0937a97023~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_045e9966ca0d4a95b58eef0937a97023~mv2.webp</photos>
+    <skipeur age="39" sex="F" participation="0">
+      <nom>Sophie FAGUET</nom>
+      <port_attache>Granville</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="59" class="Class40" longueur="12,2" annee="2018">
+    <nom>FUNAE</nom>
+    <architecte>Sam MANUARD</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_6f6d079179dc4a709c99c387824de9cb~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_6f6d079179dc4a709c99c387824de9cb~mv2.webp</photos>
+    <skipeur age="52" sex="H" participation="4">
+      <nom>Loïc FEOUET</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="60" class="Class40" longueur="12,2" annee="2025">
+    <nom>SOLANO</nom>
+    <architecte>Guelfi</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_28cf550a3461459fb044d7811831b8e2~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_28cf550a3461459fb044d7811831b8e2~mv2.webp</photos>
+    <skipeur age="31" sex="H" participation="1">
+      <nom>Robin FOLLIN</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="61" class="Imoca" longueur="18,3" annee="2007">
+    <nom>ANETT - KALHYGE</nom>
+    <architecte>Bruce FARR</architecte>
+    <photos>https://static.wixstatic.com/media/917afd_5b701c8f7ce1442281e1527dc7e2b04d~mv2.avif/v1/fit/w_960,h_2880,q_85,enc_auto/917afd_5b701c8f7ce1442281e1527dc7e2b04d~mv2.avif</photos>
+    <skipeur age="45" sex="H" participation="2">
+      <nom>Jean-Baptiste DARAMY</nom>
+      <port_attache>Hendaye</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="62" class="Imoca" longueur="18,3" annee="2022">
+    <nom>INITIATIVES CŒUR</nom>
+    <architecte>VPLP/ Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_6164d2587e05427a98d1ee6de88379ca~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_6164d2587e05427a98d1ee6de88379ca~mv2.webp</photos>
+    <skipeur age="24" sex="F" participation="0">
+      <nom>Violette DORANGE</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="63" class="Imoca" longueur="18,3" annee="2022">
+    <nom>MACIF SANTÉ PRÉVOYANCE</nom>
+    <architecte>Guillaume Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_526d276b26304f6dbf5509d4e3d987a3~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_526d276b26304f6dbf5509d4e3d987a3~mv2.webp</photos>
+    <skipeur age="36" sex="H" participation="2">
+      <nom>Sam GOODCHILD</nom>
+      <port_attache>Concarneau</port_attache>
+      <nationalite>France / Royaume-Uni</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="64" class="Imoca" longueur="18,3" annee="2026">
+    <nom>Malizia 4</nom>
+    <architecte>Antoine Koch</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_37f1e644ee314d1aaaad777e060978e9~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_37f1e644ee314d1aaaad777e060978e9~mv2.webp</photos>
+    <skipeur age="45" sex="H" participation="2">
+      <nom>BorisHERRMANN</nom>
+      <port_attache>Lorient &amp; Hambourg</port_attache>
+      <nationalite>Allemagne</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="65" class="Imoca" longueur="18,3" annee="2022">
+    <nom>MACSF</nom>
+    <architecte>Pascal Conq et Antoine Koch</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_0455eb85053d4ab2ba90d1bd1eb159fa~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_0455eb85053d4ab2ba90d1bd1eb159fa~mv2.jpg</photos>
+    <skipeur age="37" sex="H" participation="0">
+      <nom>Corentin HOREAU</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="66" class="Imoca" longueur="18,3" annee="2008">
+    <nom>RESPIRE-Ma Chance Moi Aussi</nom>
+    <architecte>FARR YACHT DESIGN</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_6c773d520f614d4496b2c54b75e30b90~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_6c773d520f614d4496b2c54b75e30b90~mv2.webp</photos>
+    <skipeur age="40" sex="H" participation="2">
+      <nom>Robin MARAIS</nom>
+      <port_attache>La Rochelle</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="67" class="Class40" longueur="" annee="2024">
+    <nom>INFLUENCE 2</nom>
+    <architecte>GUELFI</architecte>
+    <photos>https://static.wixstatic.com/media/3e0895_7493aeac5248465eb9dc5ed530f77471~mv2.avif/v1/fit/w_960,h_2880,q_85,enc_auto/3e0895_7493aeac5248465eb9dc5ed530f77471~mv2.avif</photos>
+    <skipeur age="49" sex="H" participation="2">
+      <nom>Andrea FORNARO</nom>
+      <port_attache>TALAMONE</port_attache>
+      <nationalite>ITALIE</nationalite>
+    </skipeur>
+    <auteur_saisie>Aboubacar</auteur_saisie>
+  </voilier>
+  <voilier numero="68" class="Class40" longueur="N/A" annee="2022">
+    <nom>BELGIUM OCEAN RACING - CURIUM</nom>
+    <architecte>N/A</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_196ee570fc3e4d25b221c0b92b0c1cbe~mv2.webp/v1/fit/w_1600,h_4800,q_85,enc_auto/df962b_196ee570fc3e4d25b221c0b92b0c1cbe~mv2.webp</photos>
+    <skipeur age="46" sex="H" participation="3">
+      <nom>Jonas GERCKENS</nom>
+      <port_attache>LORIENT</port_attache>
+      <nationalite>BELGIQUE</nationalite>
+    </skipeur>
+    <auteur_saisie>Aboubacar</auteur_saisie>
+  </voilier>
+  <voilier numero="69" class="Class40" longueur="12,19" annee="2025">
+    <nom>IMAGIN'ACT-SOCOMEC</nom>
+    <architecte>MARCO GUERRA / D'UBALDO-ROSSO</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_ff7da6b446f144de965f34e507ddcd95~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_ff7da6b446f144de965f34e507ddcd95~mv2.jpg</photos>
+    <skipeur age="54" sex="H" participation="0">
+      <nom>Marco GUERRA</nom>
+      <port_attache>SAINT-TROPEZ</port_attache>
+      <nationalite>ITALIE</nationalite>
+    </skipeur>
+    <auteur_saisie>Aboubacar</auteur_saisie>
+  </voilier>
+  <voilier numero="70" class="Class40" longueur="12,19" annee="2021">
+    <nom>VIRANGA</nom>
+    <architecte>VERDIER</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_89b4a646c1f14dd88f9bf5d1dc9240f3~mv2.webp/v1/fit/w_1600,h_4800,q_85,enc_auto/df962b_89b4a646c1f14dd88f9bf5d1dc9240f3~mv2.webp</photos>
+    <skipeur age="63" sex="H" participation="3">
+      <nom>Emmanuel HAMEZ</nom>
+      <port_attache>SAINT-MALO</port_attache>
+      <nationalite>FRANCE</nationalite>
+    </skipeur>
+    <auteur_saisie>Aboubacar</auteur_saisie>
+  </voilier>
+  <voilier numero="71" class="Class40" longueur="N/A" annee="N/A">
+    <nom>EORA</nom>
+    <architecte>N/A</architecte>
+    <photos>N/A</photos>
+    <skipeur age="53" sex="H" participation="0">
+      <nom>Rupert HENRY</nom>
+      <port_attache>N/A</port_attache>
+      <nationalite>Australie</nationalite>
+    </skipeur>
+    <auteur_saisie>Aboubacar</auteur_saisie>
+  </voilier>
+  <voilier numero="72" class="Class40" longueur="12,19" annee="2019">
+    <nom>WOMEN OF COURSE</nom>
+    <architecte></architecte>
+    <photos>https://static.wixstatic.com/media/df962b_68161e13d09a4349848f7112bdfc5031~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_68161e13d09a4349848f7112bdfc5031~mv2.webp</photos>
+    <skipeur age="27" sex="F" participation="0">
+      <nom>Théa KHELIF</nom>
+      <port_attache>Le Havre</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Aboubacar</auteur_saisie>
+  </voilier>
+  <voilier numero="73" class="Class40" longueur="N/A" annee="2026">
+    <nom>Inland Roots Ocean Soul</nom>
+    <architecte>Sam Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_fa8685b7904a456e95ccd4339d55146f~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_fa8685b7904a456e95ccd4339d55146f~mv2.jpg</photos>
+    <skipeur age="47" sex="H" participation="0">
+      <nom>Milan KOLACEK</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>Tchéquie</nationalite>
+    </skipeur>
+    <auteur_saisie>Aboubacar</auteur_saisie>
+  </voilier>
+  <voilier numero="74" class="Class40" longueur="12,2" annee="2023">
+    <nom>ALTERNATIVE SAILING / CONSTRUCTIONS DU BELON</nom>
+    <architecte>Sam Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_a2cf9d093c784318b332020ce3d985f8~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_a2cf9d093c784318b332020ce3d985f8~mv2.webp</photos>
+    <skipeur age="33" sex="H" participation="0">
+      <nom>Guillaume L’HOSTIS</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Aboubacar</auteur_saisie>
+  </voilier>
+  <voilier numero="75" class="Class40" longueur="12,2" annee="2022">
+    <nom>ALDERAN</nom>
+    <architecte>Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_0d2cc07b403f4aa1982650e5b288a5f6~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_0d2cc07b403f4aa1982650e5b288a5f6~mv2.jpg</photos>
+    <skipeur age="33" sex="F" participation="0">
+      <nom>Sasha LANIECE</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Matheo</auteur_saisie>
+  </voilier>
+  <voilier numero="76" class="Class40" longueur="12,19" annee="2022">
+    <nom>Fondation ARC</nom>
+    <architecte>Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_f45329b628754d7ba3d45b8297626303~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_f45329b628754d7ba3d45b8297626303~mv2.webp</photos>
+    <skipeur age="25" sex="H" participation="0">
+      <nom>Matéo LE CALVIC</nom>
+      <port_attache>La Rochelle</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Matheo</auteur_saisie>
+  </voilier>
+  <voilier numero="77" class="Class40" longueur="12,2" annee="2024">
+    <nom>BLEU BLANC PLANÈTE LOCATION</nom>
+    <architecte>Samuel Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_69377ee0518448ea8cfc0058d754a88d~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_69377ee0518448ea8cfc0058d754a88d~mv2.jpg</photos>
+    <skipeur age="37" sex="H" participation="0">
+      <nom>Quentin LE NABOUR</nom>
+      <port_attache>La Trinité-Sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Matheo</auteur_saisie>
+  </voilier>
+  <voilier numero="78" class="Class40" longueur="12,5" annee="2022">
+    <nom>Institut Imagine</nom>
+    <architecte>Cabinet Lombard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_999ec12e0a394b37a35b253ac29998c9~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_999ec12e0a394b37a35b253ac29998c9~mv2.jpg</photos>
+    <skipeur age="45" sex="H" participation="0">
+      <nom>Pierre LEBOUCHER</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Matheo</auteur_saisie>
+  </voilier>
+  <voilier numero="79" class="Class40" longueur="12,18" annee="2024">
+    <nom>CRÉDIT MUTUEL</nom>
+    <architecte>David Raison</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_af76107cdbcd413b8b573d0cba7dc0f4~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_af76107cdbcd413b8b573d0cba7dc0f4~mv2.jpg</photos>
+    <skipeur age="45" sex="H" participation="2">
+      <nom>Ian LIPINSKI</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Matheo</auteur_saisie>
+  </voilier>
+  <voilier numero="80" class="Class40" longueur="12,2" annee="2026">
+    <nom>GROUPE RÉEL</nom>
+    <architecte>Marc Lombard Yacht Design</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_9da26babd9634cd5a6824cd3ff406fab~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_9da26babd9634cd5a6824cd3ff406fab~mv2.webp</photos>
+    <skipeur age="41" sex="H" participation="1">
+      <nom>Alexis LOISON</nom>
+      <port_attache>Port La Forêt</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Matheo</auteur_saisie>
+  </voilier>
+  <voilier numero="81" class="Class40" longueur="12,2" annee="2021">
+    <nom>SIRECO</nom>
+    <architecte>Lombard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_38301c170c8b456f8e33a944cb8bd582~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_38301c170c8b456f8e33a944cb8bd582~mv2.jpg</photos>
+    <skipeur age="29" sex="H" participation="1">
+      <nom>Thomas LURTON</nom>
+      <port_attache>La Trinité-sur-mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Matheo</auteur_saisie>
+  </voilier>
+  <voilier numero="82" class="Class40" longueur="12,18" annee="2011">
+    <nom>QWANZA</nom>
+    <architecte>Guillaume VERDIER</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_75eea6bbc4eb4d69805426c387b20c25~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_75eea6bbc4eb4d69805426c387b20c25~mv2.jpg</photos>
+    <skipeur age="50" sex="H" participation="1">
+      <nom>Goulven MARIE</nom>
+      <port_attache>Marina Baie des Anges</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Matheo</auteur_saisie>
+  </voilier>
+  <voilier numero="83" class="Class40" longueur="12,2" annee="2024">
+    <nom>Patapain Les Invincibles</nom>
+    <architecte>G.Guelfi</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_aae1d1f8714447d59f145efbd417a219~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_aae1d1f8714447d59f145efbd417a219~mv2.webp</photos>
+    <skipeur age="32" sex="H" participation="2">
+      <nom>William MATHELIN MOREAUX</nom>
+      <port_attache>Lorient La Base</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Mathieu</auteur_saisie>
+  </voilier>
+  <voilier numero="84" class="Class40" longueur="12,2" annee="2022">
+    <nom>HIRSCH-CENTRAKOR</nom>
+    <architecte>LOMBARD</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_b7db5f7a0fe242dab772a38d1dc220fd~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_b7db5f7a0fe242dab772a38d1dc220fd~mv2.webp</photos>
+    <skipeur age="45" sex="H" participation="2">
+      <nom>Mikael MERGUI</nom>
+      <port_attache>HYÈRES</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Mathieu</auteur_saisie>
+  </voilier>
+  <voilier numero="85" class="Class40" longueur="12,19" annee="2022">
+    <nom>AMARRIS</nom>
+    <architecte>Lombard Yacht Design</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_520c5be81c6647c69199f26ec15145d0~mv2.jpg/v1/fill/w_800,h_450,al_c,q_80,enc_avif,quality_auto/img.jpg</photos>
+    <skipeur age="36" sex="H" participation="0">
+      <nom>Achille NEBOUT</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Mathieu</auteur_saisie>
+  </voilier>
+  <voilier numero="86" class="Class40" longueur="12,19" annee="2023">
+    <nom>Drépavoile</nom>
+    <architecte>Manuard</architecte>
+    <photos></photos>
+    <skipeur age="30" sex="H" participation="1">
+      <nom>Kéni PIPEROL</nom>
+      <port_attache>La Trinité sur Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Mathieu</auteur_saisie>
+  </voilier>
+  <voilier numero="87" class="Class40" longueur="12,2" annee="2023">
+    <nom>SOGESTRAN SEAFRIGO</nom>
+    <architecte>Sam Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_166e43b369334047b562b2c1400ac72e~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_166e43b369334047b562b2c1400ac72e~mv2.webp</photos>
+    <skipeur age="32" sex="H" participation="0">
+      <nom>Guillaume PIROUELLE</nom>
+      <port_attache>Le Havre</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Mathieu</auteur_saisie>
+  </voilier>
+  <voilier numero="88" class="Class40" longueur="12,2" annee="2024">
+    <nom>TEAM ZEISS</nom>
+    <architecte>Sam Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_69c0acd6011f4688b7790d5841787417~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_69c0acd6011f4688b7790d5841787417~mv2.jpg</photos>
+    <skipeur age="26" sex="H" participation="0">
+      <nom>Thimoté POLET</nom>
+      <port_attache>Le Havre</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Mathieu</auteur_saisie>
+  </voilier>
+  <voilier numero="89" class="Class40" longueur="12,2" annee="2009">
+    <nom>RENOVATEC SAILING TEAM</nom>
+    <architecte>G.VERDIER</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_5a989726d34749f68633b111e8989a7c~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_5a989726d34749f68633b111e8989a7c~mv2.jpg</photos>
+    <skipeur age="36" sex="H" participation="1">
+      <nom>Ulysse POZZOLI</nom>
+      <port_attache>pointe-à-pitre</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Mathieu</auteur_saisie>
+  </voilier>
+  <voilier numero="90" class="Class40" longueur="4,49" annee="2013">
+    <nom>GUSTAVE ROUSSY</nom>
+    <architecte>FINOT-CONQ</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_5bf28ceaa26b4353bfb24c9cfa114662~mv2.webp/v1/fit/w_640,h_1920,q_85,enc_auto/df962b_5bf28ceaa26b4353bfb24c9cfa114662~mv2.webp</photos>
+    <skipeur age="65" sex="H" participation="0">
+      <nom>Christophe RATEAU</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>Mathieu</auteur_saisie>
+  </voilier>
+  <voilier numero="91" class="Ultim" longueur="31" annee="2001">
+    <nom>LIAMM</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_0c0c2bb225c34fb6971a737f5d96ac7e~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_0c0c2bb225c34fb6971a737f5d96ac7e~mv2.webp</photos>
+    <skipeur age="34" sex="H" participation="1">
+      <nom>Guirec SOUDÉE</nom>
+      <port_attache>Tréguier</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="92" class="Ultim" longueur="32" annee="2017">
+    <nom>ACTUAL ULTIM 4</nom>
+    <architecte>Guillaume Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_55b4035f652940bc9600f5983fb564a1~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_55b4035f652940bc9600f5983fb564a1~mv2.jpg</photos>
+    <skipeur age="41" sex="H" participation="0">
+      <nom>Anthomy MARCHAND</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="93" class="Ultim" longueur="32" annee="2019">
+    <nom>SODEBO ULTIM 3</nom>
+    <architecte>Sodebo Design Team / BANULS Design</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_bc4c702d79b94bf8bdf932af8397de97~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_bc4c702d79b94bf8bdf932af8397de97~mv2.webp</photos>
+    <skipeur age="58" sex="H" participation="7">
+      <nom>Thomas COVILLE</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="94" class="Ultim" longueur="32" annee="2021">
+    <nom>SVR-LAZARTIGUE</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_222381d10b1e43daae78b1f273cc0300~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_222381d10b1e43daae78b1f273cc0300~mv2.webp</photos>
+    <skipeur age="29" sex="H" participation="1">
+      <nom>Tom LAPERCHE</nom>
+      <port_attache>Concarneau</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="95" class="Ultim" longueur="31,5" annee="2004">
+    <nom>IDEC SPORT - CIC</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/917afd_e0956ca669b948ba91fe61414858d3de~mv2.avif/v1/fit/w_960,h_2880,q_85,enc_auto/917afd_e0956ca669b948ba91fe61414858d3de~mv2.avif</photos>
+    <skipeur age="46" sex="F" participation="1">
+      <nom>Alexia BARRIER</nom>
+      <port_attache>Brest</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="96" class="Ultim" longueur="30" annee="2015">
+    <nom>ARMAND THIERY</nom>
+    <architecte>VPLP DESIGN</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_abd9e8fad175420795ab043af5fddeae~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_abd9e8fad175420795ab043af5fddeae~mv2.webp</photos>
+    <skipeur age="41" sex="H" participation="4">
+      <nom>Louis BURTON</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="97" class="Ultim" longueur="32" annee="2021">
+    <nom>Maxi Banque Populaire XI</nom>
+    <architecte>VPLP, GSEA Design et le Team Banque Populaire</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_616c842a9df3458d9157b40aa1351715~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_616c842a9df3458d9157b40aa1351715~mv2.jpg</photos>
+    <skipeur age="49" sex="H" participation="5">
+      <nom>Armel LE CLEAC’H</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="98" class="Class40" longueur="12,2" annee="2011">
+    <nom>MUSSULO40</nom>
+    <architecte>BRUCE FARR</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_be42bd84f7db42f0a08b0b5ddaa50735~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_be42bd84f7db42f0a08b0b5ddaa50735~mv2.jpg</photos>
+    <skipeur age="54" sex="H" participation="1">
+      <nom>Yannick REBUFFAT</nom>
+      <port_attache>Road Harbour</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="99" class="Class40" longueur="12,19" annee="2024">
+    <nom>PIERREVAL-FONDATION GOODPLANET</nom>
+    <architecte>Guillaume Verdier</architecte>
+    <photos>https://static.wixstatic.com/media/3e0895_6e41a4f9a0d6408d8e554c20c5a7d28f~mv2.avif/v1/fit/w_960,h_2880,q_85,enc_auto/3e0895_6e41a4f9a0d6408d8e554c20c5a7d28f~mv2.avif</photos>
+    <skipeur age="54" sex="H" participation="4">
+      <nom>Vincent RIOU</nom>
+      <port_attache>Loctudy</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="100" class="Class40" longueur="12,2" annee="2025">
+    <nom>MACCAFERRI FUTURA</nom>
+    <architecte>Guelfi/D'Angeli</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_e977a82beabe4d0a8eef71b71c0dcb06~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_e977a82beabe4d0a8eef71b71c0dcb06~mv2.webp</photos>
+    <skipeur age="31" sex="H" participation="1">
+      <nom>Luca ROSETTI</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>Italie</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="101" class="Class40" longueur="EA" annee="EA">
+    <nom>CANBT-OTI / RÊVE DE LARGE 5</nom>
+    <architecte>EA</architecte>
+    <photos>https://static.wixstatic.com/media/7d7d2b_5794477cb931439bb50f105e5e829a84~mv2.avif/v1/fit/w_960,h_2880,q_85,enc_auto/7d7d2b_5794477cb931439bb50f105e5e829a84~mv2.avif</photos>
+    <skipeur age="40" sex="H" participation="4">
+      <nom>Rodolphe SEPHO</nom>
+      <port_attache>Pointe-à-Pitre</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="102" class="Class40" longueur="14" annee="2022">
+    <nom>LUCENTE</nom>
+    <architecte>VPLP</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_f31144af752148d08736f3d99cbad7f9~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_f31144af752148d08736f3d99cbad7f9~mv2.webp</photos>
+    <skipeur age="29" sex="H" participation="0">
+      <nom>Matteo SERICANO</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>Italie</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="103" class="Class40" longueur="12,19" annee="2025">
+    <nom>EKINOX</nom>
+    <architecte>Gianluca Guelfi</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_b5361507b8274ca2ba559cf33c481f39~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_b5361507b8274ca2ba559cf33c481f39~mv2.jpg</photos>
+    <skipeur age="55" sex="H" participation="1">
+      <nom>Benoît SINEAU</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="104" class="Class40" longueur="12,2" annee="2020">
+    <nom>RÉAUTÉ CHOCOLAT</nom>
+    <architecte>Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_c926be79899f4a73b63264d8ac71c789~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_c926be79899f4a73b63264d8ac71c789~mv2.jpg</photos>
+    <skipeur age="35" sex="H" participation="0">
+      <nom>Lomano TAKASI</nom>
+      <port_attache>Saint-Malo</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="105" class="Class40" longueur="12,2" annee="2018">
+    <nom>Djemila Sailing-Belgium Ocean Racing</nom>
+    <architecte>Sam Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_adb1ed68a4b14a2882edbf49d0c0995a~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_adb1ed68a4b14a2882edbf49d0c0995a~mv2.webp</photos>
+    <skipeur age="31" sex="F" participation="0">
+      <nom>Djemila TASSIN</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>Belgique</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="106" class="Class40" longueur="12,19" annee="2022">
+    <nom>MIC Odyssey</nom>
+    <architecte>Guillaume Verdier</architecte>
+    <photos>EA</photos>
+    <skipeur age="37" sex="H" participation="0">
+      <nom>Jean-Baptiste TERNON</nom>
+      <port_attache>La Rochelle</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="107" class="Class40" longueur="12,2" annee="2025">
+    <nom>AfterData-Elcia</nom>
+    <architecte>Mer Forte - O. Mousselon</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_bf9eed4a124b44e6b0155bbfc83e0541~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_bf9eed4a124b44e6b0155bbfc83e0541~mv2.webp</photos>
+    <skipeur age="30" sex="H" participation="0">
+      <nom>Alexis THOMAS</nom>
+      <port_attache>La Rochelle</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="108" class="Class40" longueur="12,2" annee="2017">
+    <nom>Barco Bresil</nom>
+    <architecte>Sam Manuard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_5df77eba401543ffab3ab0683b8ac207~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_5df77eba401543ffab3ab0683b8ac207~mv2.jpg</photos>
+    <skipeur age="39" sex="H" participation="0">
+      <nom>Gaëtan THOMAS</nom>
+      <port_attache>Lorient</port_attache>
+      <nationalite>Belgique</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="109" class="Class40" longueur="12,2" annee="2026">
+    <nom>Exalt</nom>
+    <architecte>Lombard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_f23a54bb5f1e43acabaec2597957ee99~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_f23a54bb5f1e43acabaec2597957ee99~mv2.webp</photos>
+    <skipeur age="38" sex="H" participation="2">
+      <nom>Axel TREHIN</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="110" class="Vintage Mono" longueur="16,3" annee="1998">
+    <nom>GROUPE COGEDIS POUR ENFANTS DU MÉKONG</nom>
+    <architecte>Finot</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_7012610d38e6423fbbe4c0b251bb404a~mv2.jpg/v1/fit/w_640,h_1920,q_85,enc_auto/df962b_7012610d38e6423fbbe4c0b251bb404a~mv2.jpg</photos>
+    <skipeur age="67" sex="H" participation="1">
+      <nom>Patrick ISOARD</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="111" class="Vintage Mono" longueur="18,28" annee="2000">
+    <nom>ARMOR-LUX - LE FINISTÈRE ASSURANCE</nom>
+    <architecte>Finot-conq</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_a61730ab0c2243beaf2c0f93894cebda~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_a61730ab0c2243beaf2c0f93894cebda~mv2.webp</photos>
+    <skipeur age="28" sex="H" participation="1">
+      <nom>Kieran LE BORGNE</nom>
+      <port_attache>Brest</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="112" class="Vintage Mono" longueur="17,9" annee="1986">
+    <nom>ALEGRIA</nom>
+    <architecte>German Frers</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_39e04ce6d47b4c929076a9dc1773df6f~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_39e04ce6d47b4c929076a9dc1773df6f~mv2.webp</photos>
+    <skipeur age="67" sex="H" participation="2">
+      <nom>Jean LE CAM</nom>
+      <port_attache>Port La Forêt</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="113" class="Vintage Mono" longueur="15,24" annee="1989">
+    <nom>FEVE - Votre épargne finance des fermes bio</nom>
+    <architecte>Georges Auzepy-Brenneur</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_07c59dae929a4149b2e135c48cf46004~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_07c59dae929a4149b2e135c48cf46004~mv2.webp</photos>
+    <skipeur age="59" sex="H" participation="1">
+      <nom>Frédéric MAILHOS</nom>
+      <port_attache>Quiberon</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="114" class="Vintage Mono" longueur="16" annee="2021">
+    <nom>ECOLHUMA</nom>
+    <architecte>Marc Lombard</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_9e7f867933c94fd1af8af0f29a45e455~mv2.jpg/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_9e7f867933c94fd1af8af0f29a45e455~mv2.jpg</photos>
+    <skipeur age="52" sex="H" participation="1">
+      <nom>Olivier NEMSGUERN</nom>
+      <port_attache>Cherbourg</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+  <voilier numero="115" class="Vintage Mono" longueur="16" annee="2007">
+    <nom>USE IT AGAIN FOR YOUTH</nom>
+    <architecte>Finot Conq</architecte>
+    <photos>https://static.wixstatic.com/media/df962b_df6595acdda04804937a0120f2ccfca7~mv2.webp/v1/fit/w_960,h_2880,q_85,enc_auto/df962b_df6595acdda04804937a0120f2ccfca7~mv2.webp</photos>
+    <skipeur age="20" sex="H" participation="0">
+      <nom>Titouan PILLIARD</nom>
+      <port_attache>La Trinité-sur-Mer</port_attache>
+      <nationalite>France</nationalite>
+    </skipeur>
+    <auteur_saisie>IR</auteur_saisie>
+  </voilier>
+</voiliers>
